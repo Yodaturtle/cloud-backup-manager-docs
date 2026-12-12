@@ -1,0 +1,60 @@
+site_name: Cloud Backup Manager
+site_description: Handbook for Cloud Backup Manager – self-hosted, file-based backup software for Linux servers with Docker support.
+site_author: Nassi
+site_url: https://yodaturtle.github.io/cloud-backup-manager-docs/
+repo_name: cloud-backup-manager
+repo_url: https://github.com/yodaturtle/cloud-backup-manager
+edit_uri: ""
+copyright: Copyright &copy; 2026 Nassi – GPL-3.0-or-later. Developed with AI (Anthropic's Claude).
+
+theme:
+  name: material
+  language: en
+  logo: images/logo.svg
+  favicon: images/logo.svg
+  font: false
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+
+nav:
+  - Introduction: index.md
+  - Installation: installation.md
+  - First steps: first-steps.md
+  - Servers: servers.md
+  - Backup jobs: backup-jobs.md
+  - Docker and databases: docker.md
+  - Restore points: restore-points.md
+  - Restore: restore.md
+  - E-mail and notifications: email.md
+  - Settings: settings.md
+  - Operations: operations.md
+  - Security model: security.md
