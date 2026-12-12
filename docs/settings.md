@@ -9,7 +9,7 @@ areas ask for a confirmation of your identity.
 |---|---|
 | General | application name, public address, time zone, default language, defaults for new jobs, concurrent backups |
 | Sign-in | password rules, sessions, sign-in throttling, step-up validity |
-| Single sign-on | OpenID Connect (see below) |
+| Single sign-on | OpenID Connect (see [Single sign-on](single-sign-on.md)) |
 | Users | accounts, roles, password resets, ending sessions |
 | Security | trusted proxies, admin-rights durations, allowed private targets |
 | Storage | warning thresholds for free space, default encryption |
@@ -21,13 +21,8 @@ areas ask for a confirmation of your identity.
 
 ## Single sign-on
 
-Sign-in through an identity provider with OpenID Connect (code flow with
-PKCE), tested with Keycloak. Accounts are created at the first sign-in;
-application roles follow rules on groups, client roles or realm roles. With
-read access for the client's service account, groups and roles are offered
-from the provider's directory and stay assigned when they are renamed.
-Back-channel and RP-initiated logout are supported. The local sign-in is
-always available at `/login?local=1`.
+Sign-in through Keycloak, Microsoft Entra ID or another OpenID Connect
+provider – see [Single sign-on](single-sign-on.md).
 
 ![Single sign-on](images/settings-sso.png)
 

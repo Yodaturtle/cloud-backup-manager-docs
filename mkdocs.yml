@@ -56,5 +56,6 @@ nav:
   - Restore: restore.md
   - E-mail and notifications: email.md
   - Settings: settings.md
+  - Single sign-on: single-sign-on.md
   - Operations: operations.md
   - Security model: security.md
