@@ -27,7 +27,10 @@ The helper consists of two small static programs:
   restores.
 
 The tab **Remote helper** shows the installed version. After an update of
-the application, outdated helpers are reported; update them there.
+the application, outdated helpers are reported; update them there, or all
+at once with **Update all helpers** in the server list. It processes the
+servers one after another; a server without active admin rights asks for
+them in the same dialog and can be skipped.
 
 ## Admin rights
 

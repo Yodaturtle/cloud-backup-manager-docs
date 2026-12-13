@@ -64,3 +64,18 @@ Every run has a page with phases, data figures and a timeline.
 
 Runs are queued per server and globally; running backups can be cancelled.
 Connection losses are retried automatically.
+
+## Backup reports
+
+Every finished run leaves a report under *Backup → Reports*: result,
+trigger, times, data figures, the sources of the job at that time and the
+complete timeline. Reports have their own retention period (*Settings →
+Retention → Backup reports*, default 730 days, can be set to *Permanent*)
+and stay when the run, its restore point or the job is deleted.
+
+- Filter by job, result and period; search; sort every column.
+- **Download (HTML)** saves a single report as a self-contained page for
+  archiving or printing.
+- **Export overview** saves the filtered list with the counts per result.
+- The job page links to its reports.
+
