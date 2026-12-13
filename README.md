@@ -1,19 +1,13 @@
-# Cloud Backup Manager – Handbook
+# WP Lighthouse – Manual
 
-Source of the English handbook for
-[Cloud Backup Manager](https://github.com/yodaturtle/cloud-backup-manager),
-published with GitHub Pages at
-<https://yodaturtle.github.io/cloud-backup-manager-docs/>.
-
-Built with MkDocs and the Material theme:
+Source of the manual website for [WP Lighthouse](https://github.com/Yodaturtle/wp-lighthouse), built with [VitePress](https://vitepress.dev) and published with GitHub Pages: https://yodaturtle.github.io/wp-lighthouse-docs/
 
 ```bash
-pip install -r requirements.txt
-mkdocs serve
+npm ci
+npm run dev      # local preview
+npm run build    # static site in .vitepress/dist
 ```
 
-Developed with AI: the handbook was written by an AI assistant (Anthropic's
-Claude) and reviewed by the author. The screenshots come from a demo
-installation with fictitious data.
+> **Developed with AI.** The software and this manual were developed with the help of AI.
 
-License: GNU General Public License v3.0 or later.
+License: GPL-3.0-or-later, like the software.
