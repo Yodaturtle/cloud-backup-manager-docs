@@ -42,3 +42,24 @@ configurations. Each problem is reported once; an all-clear message follows
 when it is resolved.
 
 ![Notifications](images/settings-notifications.png)
+
+## Backup reports by e-mail
+
+*Settings → Report mails* sends the [backup reports](backup-jobs.md) by
+e-mail, through the same delivery as all other mails (mail log, simulation
+mode):
+
+| Setting | Options |
+|---|---|
+| Recipients | one address per line |
+| After each run | no mail · only with warnings or failures · always |
+| Summary | off · daily · weekly (weekday), at a full hour in the default time zone |
+| Selected jobs only | limits both kinds of mail to the chosen jobs |
+
+The summary covers the period up to its scheduled time: counts per result,
+one line per job with its last run, and all failures and warnings with a
+link to the report. Scheduled jobs without any run in the period are listed
+as *No run*. After a downtime the latest missed summary is sent once.
+**Send test report …** sends the summary of the latest period at once,
+after a confirmation.
+

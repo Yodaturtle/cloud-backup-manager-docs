@@ -78,4 +78,5 @@ and stay when the run, its restore point or the job is deleted.
   archiving or printing.
 - **Export overview** saves the filtered list with the counts per result.
 - The job page links to its reports.
+- Reports can also be sent by e-mail, see [E-mail and notifications](email.md).
 
